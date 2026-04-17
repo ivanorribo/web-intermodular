@@ -1,0 +1,141 @@
+/* GENERAL */
+:root {
+    --verde-principal: #2e7d32;
+    --verde-claro: #4caf50;
+    --blanco: #ffffff;
+    --gris-oscuro: #333333;
+    --gris-claro: #f4f4f4;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--gris-oscuro);
+    background-color: var(--blanco);
+}
+
+/* ACCESIBILIDAD: Foco claro */
+a:focus, button:focus, input:focus {
+    outline: 3px solid #ffa000;
+}
+
+/* CABECERA */
+header {
+    background-color: var(--verde-principal);
+    color: white;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.btn-idioma {
+    background-color: white;
+    color: var(--verde-principal);
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* SECCIONES */
+section {
+    padding: 40px 10%;
+}
+
+h1, h2 {
+    color: var(--verde-principal);
+}
+
+.hero {
+    background-color: var(--verde-claro);
+    color: white;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: var(--gris-claro);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* MULTIMEDIA */
+.media-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+img, video {
+    max-width: 50%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* FORMULARIO */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: auto;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: var(--verde-principal);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: var(--verde-claro);
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: var(--gris-oscuro);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
